@@ -115,6 +115,10 @@ ESV phản ánh quan điểm phê bình văn bản hiện đại; NKJV giữ l�
 
 ### 1. Matthew 17:21
 
+NKJV: But I say to you that Elijah has come already, and they did not know him but did to him whatever they wished. Likewise the Son of Man is also about to suffer at their hands.
+ESV: But I tell you that Elijah has already come, and they did not recognize him, but did to him whatever they pleased. So also the Son of Man will certainly suffer at their hands.
+
+
 |NKJV|ESV|
 |---|---|
 |Có câu đầy đủ|**Bỏ trong thân văn**, chỉ để chú thích|
@@ -126,6 +130,8 @@ ESV phản ánh quan điểm phê bình văn bản hiện đại; NKJV giữ l�
 ---
 
 ### 2. Matthew 18:11
+
+NKJV: For[a] the Son of Man has come to save that which was lost.
 
 |NKJV|ESV|
 |---|---|
@@ -145,13 +151,21 @@ ESV phản ánh quan điểm phê bình văn bản hiện đại; NKJV giữ l�
 **Vấn đề lớn**:
 
 - Sự sống lại
-    
 - Phép lạ, nói tiếng lạ, chữa bệnh
-    
 
 ---
 
 ### 4. Luke 23:34a
+
+NKJV: 
+
+> Then Jesus said, “Father, forgive them, for they do not know what they do.”.
+> And they divided His garments and cast lots.
+
+ESV:
+
+> And Jesus said, “Father, forgive them, for they know not what they do.”[a] 
+> And they cast lots to divide his garments.
 
 |NKJV|ESV|
 |---|---|
