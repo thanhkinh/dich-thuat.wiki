@@ -111,11 +111,162 @@ ESV phản ánh quan điểm phê bình văn bản hiện đại; NKJV giữ l�
 
 **Khuyến nghị thực tế**: dùng **song song ESV + NKJV** khi học nghiêm túc.
 
+## Bảng so sánh các câu gây tranh luận (ESV vs NKJV)
+
+### 1. Matthew 17:21
+
+|NKJV|ESV|
+|---|---|
+|Có câu đầy đủ|**Bỏ trong thân văn**, chỉ để chú thích|
+
+**Nội dung**: “This kind does not go out except by prayer and fasting.”  
+**Lý do**: Không có trong các thủ bản sớm (ℵ, B).  
+**Vấn đề thần học**: Cầu nguyện & kiêng ăn.
+
 ---
 
-## Câu hỏi nên đào sâu thêm
+### 2. Matthew 18:11
 
-- Các câu “textual variants” nào ảnh hưởng thần học đáng kể giữa ESV và NKJV?
-- NKJV dùng Majority Text ở mức nào so với Byzantine Textform?
-- ESV xử lý các câu tranh luận (Mark 16, John 7–8) ra sao?
-- Dùng bản nào làm **base text** khi giảng dạy?
+|NKJV|ESV|
+|---|---|
+|Có|Bỏ / chú thích|
+
+**Nội dung**: “For the Son of Man has come to save that which was lost.”  
+**Nguồn**: Có trong Majority Text, thiếu trong Critical Text.
+
+---
+
+### 3. Mark 16:9–20 (Kết dài Mác)
+
+|NKJV|ESV|
+|---|---|
+|Giữ nguyên, có chú thích|Đặt trong ngoặc + cảnh báo mạnh|
+
+**Vấn đề lớn**:
+
+- Sự sống lại
+    
+- Phép lạ, nói tiếng lạ, chữa bệnh
+    
+
+---
+
+### 4. Luke 23:34a
+
+|NKJV|ESV|
+|---|---|
+|Có|Bỏ hoặc chú thích|
+
+**Nội dung**: “Father, forgive them, for they do not know what they do.”  
+**Hệ quả**: Lời tha thứ trực tiếp từ thập giá.
+
+---
+
+### 5. John 5:4
+
+|NKJV|ESV|
+|---|---|
+|Có|Bỏ|
+
+**Nội dung**: Thiên sứ khuấy nước tại hồ Bết-sai-đa.  
+**Lý do**: Bị xem là chú giải thêm vào sau.
+
+---
+
+### 6. John 7:53 – 8:11 (Người đàn bà ngoại tình)
+
+|NKJV|ESV|
+|---|---|
+|Giữ, có chú thích|Đặt trong ngoặc + ghi rõ “không có trong thủ bản sớm”|
+
+**Vấn đề**:
+
+- Lòng thương xót
+    
+- Thẩm quyền văn bản
+    
+
+---
+
+### 7. Acts 8:37
+
+|NKJV|ESV|
+|---|---|
+|Có|Bỏ|
+
+**Nội dung**: Tuyên xưng đức tin trước khi báp-têm.  
+**Hệ quả**: Thần học báp-têm cá nhân.
+
+---
+
+### 8. Acts 15:34
+
+|NKJV|ESV|
+|---|---|
+|Có|Bỏ|
+
+**Nội dung**: Silas ở lại Antiôch.  
+**Ảnh hưởng**: Nhỏ, mang tính lịch sử.
+
+---
+
+### 9. Acts 28:29
+
+|NKJV|ESV|
+|---|---|
+|Có|Bỏ|
+
+---
+
+### 10. Romans 8:1
+
+|NKJV|ESV|
+|---|---|
+|“who do not walk according to the flesh…”|Chỉ giữ mệnh đề đầu|
+
+**Vấn đề**:
+
+- NKJV theo Textus Receptus
+- ESV theo thủ bản sớm hơn
+
+---
+
+### 11. 1 Timothy 3:16
+
+|NKJV|ESV|
+|---|---|
+|“God was manifested in the flesh”|“He was manifested in the flesh”|
+
+**Trọng điểm thần học**: Thần tính của Đấng Christ.  
+**Lý do**: θεός vs ὃς (God vs He).
+
+---
+
+### 12. 1 John 5:7–8 (Comma Johanneum)
+
+|NKJV|ESV|
+|---|---|
+|Có trong chú thích|Không có|
+
+**Nội dung**: Công thức Ba Ngôi rõ ràng.  
+**Đánh giá học thuật**: Không có trong Hy Lạp cổ.
+
+---
+
+## Tổng kết nhanh
+
+|Tiêu chí|NKJV|ESV|
+|---|---|---|
+|Giữ câu truyền thống|✅|❌|
+|Theo Majority/Textus Receptus|✅|❌|
+|Theo thủ bản sớm|❌|✅|
+|Phù hợp phê bình văn bản|⚠️|✅|
+
+---
+
+## Câu hỏi nên đào sâu tiếp
+
+- Câu nào **ảnh hưởng trực tiếp thần học** nhất?
+- Majority Text có thực sự “kém” Critical Text?
+- Các Hội Thánh sơ khai dùng bản văn nào?    
+- NASB xử lý các câu này ra sao?
